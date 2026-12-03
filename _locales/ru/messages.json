@@ -1,0 +1,87 @@
+{
+  "appName": {
+    "message": "Change Case - Конвертер текста из буфера обмена",
+    "description": "The name of the extension."
+  },
+  "appDesc": {
+    "message": "Легко преобразуйте и форматируйте регистр текста из буфера обмена или выделенного фрагмента на веб-странице в один клик.",
+    "description": "The description of the extension."
+  },
+  "releaseNotesV22": {
+    "message": "Что нового в v2.2: добавлен формат Title-Kebab-Case (Chicago) по правилам капитализации Chicago Manual of Style для португальского и английского языков; новая кнопка во всплывающем окне и пункт контекстного меню.",
+    "description": "Release notes for version 2.2."
+  },
+  "headerTitle": {
+    "message": "Конвертер текста из буфера обмена",
+    "description": "Header title displayed in the popup."
+  },
+  "contextMenuParent": {
+    "message": "Change Case",
+    "description": "Parent context menu item."
+  },
+  "cmdUppercase": {
+    "message": "Преобразовать выделение/буфер в UPPERCASE",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdLowercase": {
+    "message": "Преобразовать выделение/буфер в lowercase",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdTitleCase": {
+    "message": "Преобразовать выделение/буфер в Title Case",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdCamelCase": {
+    "message": "Преобразовать выделение/буфер в camelCase",
+    "description": "Keyboard shortcut description."
+  },
+  "btnCapitalize": {
+    "message": "Как в предложениях",
+    "description": "Capitalize first letter of sentences."
+  },
+  "btnTitleCase": {
+    "message": "Title Case",
+    "description": "Title Case button label."
+  },
+  "btnUppercase": {
+    "message": "UPPERCASE",
+    "description": "UPPERCASE button label."
+  },
+  "btnLowercase": {
+    "message": "lowercase",
+    "description": "lowercase button label."
+  },
+  "btnConstantCase": {
+    "message": "CONSTANT_CASE",
+    "description": "CONSTANT_CASE button label."
+  },
+  "btnPascalCase": {
+    "message": "PascalCase",
+    "description": "PascalCase button label."
+  },
+  "btnCamelCase": {
+    "message": "camelCase",
+    "description": "camelCase button label."
+  },
+  "btnSnakeCase": {
+    "message": "snake_case",
+    "description": "snake_case button label."
+  },
+  "btnDotCase": {
+    "message": "dot.case",
+    "description": "dot.case button label."
+  },
+  "btnParamCase": {
+    "message": "param-case",
+    "description": "param-case button label."
+  },
+  "btnTitleKebabCaseChicago": {
+    "message": "Title-Kebab-Case (Chicago)",
+    "description": "Title-Kebab-Case using Chicago Manual of Style rules button label."
+  },
+  "btnNoAccents": {
+    "message": "Без диакритики",
+    "description": "Remove accents button label."
+  }
+}
+

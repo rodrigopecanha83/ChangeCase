@@ -43,6 +43,9 @@ Extensão para navegadores baseados em Chromium que converte textos da área de 
 
 ## Histórico de Versões
 
+### v2.3 - 2026-12-03
+- Adicionado suporte a novos idiomas na internacionalização (i18n): Hindi (`hi`), Alemão (`de`) e Russo (`ru`).
+
 ### v2.2 - 2026-10-26
 - Adicionada a conversão **Title-Kebab-Case (Chicago)** com regras de capitalização do *The Chicago Manual of Style* para português e inglês.
 - Atualização do menu de contexto e do popup com novo botão e atalho.

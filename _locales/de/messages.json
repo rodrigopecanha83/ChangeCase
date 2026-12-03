@@ -1,0 +1,87 @@
+{
+  "appName": {
+    "message": "Change Case - Zwischenablage-Textkonverter",
+    "description": "The name of the extension."
+  },
+  "appDesc": {
+    "message": "Konvertieren und formatieren Sie die Groß-/Kleinschreibung von Text aus der Zwischenablage oder markierten Webseitenbereichen mit einem Klick.",
+    "description": "The description of the extension."
+  },
+  "releaseNotesV22": {
+    "message": "Neu in v2.2: Format Title-Kebab-Case (Chicago) gemäß den Großschreibungsregeln des Chicago Manual of Style für Portugiesisch und Englisch hinzugefügt; neue Popup-Schaltfläche und Kontextmenü-Eintrag.",
+    "description": "Release notes for version 2.2."
+  },
+  "headerTitle": {
+    "message": "Zwischenablage-Textkonverter",
+    "description": "Header title displayed in the popup."
+  },
+  "contextMenuParent": {
+    "message": "Change Case",
+    "description": "Parent context menu item."
+  },
+  "cmdUppercase": {
+    "message": "Auswahl/Zwischenablage in UPPERCASE umwandeln",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdLowercase": {
+    "message": "Auswahl/Zwischenablage in lowercase umwandeln",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdTitleCase": {
+    "message": "Auswahl/Zwischenablage in Title Case umwandeln",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdCamelCase": {
+    "message": "Auswahl/Zwischenablage in camelCase umwandeln",
+    "description": "Keyboard shortcut description."
+  },
+  "btnCapitalize": {
+    "message": "Satzanfang groß",
+    "description": "Capitalize first letter of sentences."
+  },
+  "btnTitleCase": {
+    "message": "Title Case",
+    "description": "Title Case button label."
+  },
+  "btnUppercase": {
+    "message": "UPPERCASE",
+    "description": "UPPERCASE button label."
+  },
+  "btnLowercase": {
+    "message": "lowercase",
+    "description": "lowercase button label."
+  },
+  "btnConstantCase": {
+    "message": "CONSTANT_CASE",
+    "description": "CONSTANT_CASE button label."
+  },
+  "btnPascalCase": {
+    "message": "PascalCase",
+    "description": "PascalCase button label."
+  },
+  "btnCamelCase": {
+    "message": "camelCase",
+    "description": "camelCase button label."
+  },
+  "btnSnakeCase": {
+    "message": "snake_case",
+    "description": "snake_case button label."
+  },
+  "btnDotCase": {
+    "message": "dot.case",
+    "description": "dot.case button label."
+  },
+  "btnParamCase": {
+    "message": "param-case",
+    "description": "param-case button label."
+  },
+  "btnTitleKebabCaseChicago": {
+    "message": "Title-Kebab-Case (Chicago)",
+    "description": "Title-Kebab-Case using Chicago Manual of Style rules button label."
+  },
+  "btnNoAccents": {
+    "message": "Ohne Akzente",
+    "description": "Remove accents button label."
+  }
+}
+

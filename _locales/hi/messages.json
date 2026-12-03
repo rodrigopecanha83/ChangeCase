@@ -1,0 +1,87 @@
+{
+  "appName": {
+    "message": "Change Case - क्लिपबोर्ड टेक्स्ट कनवर्टर",
+    "description": "The name of the extension."
+  },
+  "appDesc": {
+    "message": "एक क्लिक से अपने क्लिपबोर्ड या वेब पेज पर चयनित टेक्स्ट के केस को आसानी से बदलें और फ़ॉर्मेट करें।",
+    "description": "The description of the extension."
+  },
+  "releaseNotesV22": {
+    "message": "v2.2 में नया क्या है: पुर्तगाली और अंग्रेज़ी के लिए शिकागो मैनुअल ऑफ़ स्टाइल के कैपिटलाइज़ेशन नियमों के अनुसार Title-Kebab-Case (Chicago) फ़ॉर्मेट जोड़ा गया; नया पॉपअप बटन और कॉन्टेक्स्ट मेनू आइटम।",
+    "description": "Release notes for version 2.2."
+  },
+  "headerTitle": {
+    "message": "क्लिपबोर्ड टेक्स्ट कनवर्टर",
+    "description": "Header title displayed in the popup."
+  },
+  "contextMenuParent": {
+    "message": "Change Case",
+    "description": "Parent context menu item."
+  },
+  "cmdUppercase": {
+    "message": "चयन/क्लिपबोर्ड को UPPERCASE में बदलें",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdLowercase": {
+    "message": "चयन/क्लिपबोर्ड को lowercase में बदलें",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdTitleCase": {
+    "message": "चयन/क्लिपबोर्ड को Title Case में बदलें",
+    "description": "Keyboard shortcut description."
+  },
+  "cmdCamelCase": {
+    "message": "चयन/क्लिपबोर्ड को camelCase में बदलें",
+    "description": "Keyboard shortcut description."
+  },
+  "btnCapitalize": {
+    "message": "वाक्य केस (Sentence case)",
+    "description": "Capitalize first letter of sentences."
+  },
+  "btnTitleCase": {
+    "message": "Title Case",
+    "description": "Title Case button label."
+  },
+  "btnUppercase": {
+    "message": "UPPERCASE",
+    "description": "UPPERCASE button label."
+  },
+  "btnLowercase": {
+    "message": "lowercase",
+    "description": "lowercase button label."
+  },
+  "btnConstantCase": {
+    "message": "CONSTANT_CASE",
+    "description": "CONSTANT_CASE button label."
+  },
+  "btnPascalCase": {
+    "message": "PascalCase",
+    "description": "PascalCase button label."
+  },
+  "btnCamelCase": {
+    "message": "camelCase",
+    "description": "camelCase button label."
+  },
+  "btnSnakeCase": {
+    "message": "snake_case",
+    "description": "snake_case button label."
+  },
+  "btnDotCase": {
+    "message": "dot.case",
+    "description": "dot.case button label."
+  },
+  "btnParamCase": {
+    "message": "param-case",
+    "description": "param-case button label."
+  },
+  "btnTitleKebabCaseChicago": {
+    "message": "Title-Kebab-Case (Chicago)",
+    "description": "Title-Kebab-Case using Chicago Manual of Style rules button label."
+  },
+  "btnNoAccents": {
+    "message": "बिना उच्चारण चिह्न",
+    "description": "Remove accents button label."
+  }
+}
+
