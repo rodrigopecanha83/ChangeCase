@@ -1,0 +1,210 @@
+================================================================================
+CHROME WEB STORE - LISTAGEM E PRIVACIDADE (Change Case v2.3)
+================================================================================
+
+--------------------------------------------------------------------------------
+BLOCO 1: DETALHES DO PRODUTO (PRODUCT DETAILS)
+--------------------------------------------------------------------------------
+
+=== 1. ENGLISH (Primary / Default) ===
+Title:
+Change Case - Clipboard Text Converter
+
+Summary (max 132 chars):
+Convert and format text casing from your clipboard or selected web text in one click: UPPERCASE, Title Case, camelCase, and more.
+
+Suggested Category:
+Productivity
+
+Description:
+Change Case is a lightweight, fast, and privacy-first Chrome extension that lets you convert and format text casing directly from your clipboard or from any selected text on a web page with a single click.
+
+Key Features:
+• Standard Text Formats: Sentence case, Title Case, UPPERCASE, lowercase, and No accents (diacritics removal).
+• Developer & Naming Formats: CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case, and Title-Kebab-Case (Chicago Manual of Style rules for Portuguese and English).
+• Context Menu Integration: Right-click any selected text on a webpage to convert and replace it in place (in editable fields) or copy the converted result to your clipboard.
+• Keyboard Shortcuts: Quickly convert text using customizable shortcuts (UPPERCASE, lowercase, Title Case, camelCase).
+• Multilingual Interface: Available in English, Portuguese (BR & PT), Spanish, French, Hindi, German, and Russian.
+
+Privacy & Security:
+• 100% local processing inside your browser.
+• Zero tracking, zero analytics, and no external servers.
+
+How to Use:
+1. Click the extension icon to convert text currently in your clipboard, or
+2. Select text on any webpage, right-click, and choose "Change Case" -> desired format.
+
+--------------------------------------------------------------------------------
+
+=== 2. PORTUGUÊS (Brasil / Portugal) ===
+Título:
+Change Case - Conversor de Texto da Área de Transferência
+
+Resumo (máx. 132 caracteres):
+Converta e formate maiúsculas/minúsculas da área de transferência ou de textos selecionados na web com 1 clique.
+
+Categoria Sugerida:
+Produtividade
+
+Descrição:
+Change Case é uma extensão leve, rápida e focada em privacidade que permite converter e formatar a capitalização de textos diretamente da sua área de transferência ou de qualquer texto selecionado em páginas da web com apenas um clique.
+
+Principais Recursos:
+• Formatos de Texto: Primeira letra maiúscula (Sentence case), Title Case, MAIÚSCULAS, minúsculas e Sem acentos.
+• Formatos para Desenvolvedores e Padronização: CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case e Title-Kebab-Case (regras do The Chicago Manual of Style para português e inglês).
+• Menu de Contexto: Clique com o botão direito em qualquer texto selecionado na página para converter e substituir diretamente (em campos editáveis) ou copiar o resultado.
+• Atalhos de Teclado: Converta rapidamente usando atalhos personalizáveis (UPPERCASE, lowercase, Title Case, camelCase).
+• Interface Multilíngue: Disponível em Português (BR e PT), Inglês, Espanhol, Francês, Hindi, Alemão e Russo.
+
+Privacidade e Segurança:
+• Processamento 100% local no seu navegador.
+• Zero rastreamento, zero telemetria e sem servidores externos.
+
+Como Usar:
+1. Clique no ícone da extensão para converter o texto da área de transferência, ou
+2. Selecione um texto na página, clique com o botão direito e escolha "Change Case" -> formato desejado.
+
+--------------------------------------------------------------------------------
+
+=== 3. ESPAÑOL ===
+Título:
+Change Case - Conversor de Texto del Portapapeles
+
+Resumen (máx. 132 caracteres):
+Convierte y formatea mayúsculas y minúsculas desde tu portapapeles o texto seleccionado en la web con un solo clic.
+
+Categoría Sugerida:
+Productividad
+
+Descripción:
+Change Case es una extensión ligera, rápida y centrada en la privacidad que te permite convertir y formatear las mayúsculas y minúsculas del texto en tu portapapeles o seleccionado en cualquier página web con un solo clic.
+
+Características Principales:
+• Formatos de Texto: Tipo oración, Title Case, MAYÚSCULAS, minúsculas y Sin acentos.
+• Formatos para Desarrolladores: CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case y Title-Kebab-Case (reglas del Manual de Estilo de Chicago para portugués e inglés).
+• Menú Contextual: Haz clic derecho en cualquier texto seleccionado para convertirlo y reemplazarlo o copiarlo al portapapeles.
+• Atajos de Teclado: Convierte texto rápidamente con atajos personalizables.
+• Interfaz Multilingüe: Disponible en Español, Inglés, Portugués (BR y PT), Francés, Hindi, Alemán y Ruso.
+
+Privacidad y Seguridad:
+• Procesamiento 100% local en tu navegador.
+• Sin rastreo ni servidores externos.
+
+--------------------------------------------------------------------------------
+
+=== 4. FRANÇAIS ===
+Titre :
+Change Case - Convertisseur de Texte du Presse-papiers
+
+Résumé (max 132 caractères) :
+Convertissez et formatez la casse du texte depuis votre presse-papiers ou une sélection web en un seul clic.
+
+Catégorie Suggérée :
+Productivité
+
+Description :
+Change Case est une extension légère, rapide et respectueuse de la vie privée qui vous permet de convertir et formater la casse du texte depuis votre presse-papiers ou toute sélection sur une page web en un clic.
+
+Fonctionnalités Principales :
+• Formats de Texte : Majuscule en début de phrase, Title Case, MAJUSCULES, minuscules et Sans accents.
+• Formats Développeurs : CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case et Title-Kebab-Case (règles du Chicago Manual of Style).
+• Menu Contextuel : Faites un clic droit sur le texte sélectionné pour le convertir et le remplacer ou le copier.
+• Raccourcis Clavier : Convertissez rapidement avec des raccourcis personnalisables.
+• Interface Multilingue : Disponible en Français, Anglais, Portugais (BR et PT), Espagnol, Hindi, Allemand et Russe.
+
+Confidentialité et Sécurité :
+• Traitement 100% local dans votre navigateur.
+• Aucun suivi, aucune donnée envoyée à des serveurs externes.
+
+--------------------------------------------------------------------------------
+
+=== 5. HINDI (हिन्दी) ===
+शीर्षक:
+Change Case - क्लिपबोर्ड टेक्स्ट कनवर्टर
+
+सारांश (अधिकतम 132 वर्ण):
+एक क्लिक से अपने क्लिपबोर्ड या वेब पेज पर चयनित टेक्स्ट के केस को आसानी से बदलें और फ़ॉर्मेट करें।
+
+सुझाई गई श्रेणी:
+उत्पादकता (Productivity)
+
+विवरण:
+Change Case एक तेज़, हल्का और गोपनीयता-केंद्रित Chrome एक्सटेंशन है जो आपको एक क्लिक में क्लिपबोर्ड या वेब पेज पर चयनित टेक्स्ट का केस बदलने की सुविधा देता है।
+
+मुख्य विशेषताएं:
+• मानक टेक्स्ट फ़ॉर्मेट: Sentence case, Title Case, UPPERCASE, lowercase और बिना उच्चारण चिह्न (No accents)।
+• डेवलपर फ़ॉर्मेट: CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case और Title-Kebab-Case (Chicago)।
+• कॉन्टेक्स्ट मेनू और कीबोर्ड शॉर्टकट: चयनित टेक्स्ट पर राइट-क्लिक करें या शॉर्टकट का उपयोग करें।
+• बहुभाषी इंटरफ़ेस: अंग्रेज़ी, पुर्तगाली, स्पेनिश, फ्रेंच, हिन्दी, जर्मन और रूसी में उपलब्ध।
+
+--------------------------------------------------------------------------------
+
+=== 6. DEUTSCH ===
+Titel:
+Change Case - Zwischenablage-Textkonverter
+
+Kurzbeschreibung (max. 132 Zeichen):
+Konvertieren Sie Groß-/Kleinschreibung aus der Zwischenablage oder markiertem Webtext mit einem Klick.
+
+Vorgeschlagene Kategorie:
+Produktivität
+
+Beschreibung:
+Change Case ist eine schnelle, schlanke und datenschutzfreundliche Chrome-Erweiterung, mit der Sie Text aus der Zwischenablage oder markierten Text auf Webseiten mit einem Klick formatieren können.
+
+Hauptfunktionen:
+• Standardformate: Satzanfang groß, Title Case, UPPERCASE, lowercase und Ohne Akzente.
+• Entwicklerformate: CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case und Title-Kebab-Case (Chicago).
+• Kontextmenü & Tastenkombinationen: Rechtsklick auf markierten Text oder anpassbare Kurzbefehle.
+• Mehrsprachig: Verfügbar in Deutsch, Englisch, Portugiesisch, Spanisch, Französisch, Hindi und Russisch.
+
+--------------------------------------------------------------------------------
+
+=== 7. РУССКИЙ ===
+Название:
+Change Case - Конвертер текста из буфера обмена
+
+Краткое описание (макс. 132 символа):
+Преобразуйте регистр текста из буфера обмена или выделенного фрагмента на веб-странице в один клик.
+
+Рекомендуемая категория:
+Производительность
+
+Описание:
+Change Case — это легкое, быстрое и конфиденциальное расширение для Chrome, позволяющее изменять регистр текста из буфера обмена или выделенного фрагмента на странице одним нажатием.
+
+Основные возможности:
+• Стандартные форматы: Как в предложениях, Title Case, UPPERCASE, lowercase и Без диакритики.
+• Форматы для разработчиков: CONSTANT_CASE, PascalCase, camelCase, snake_case, dot.case, param-case и Title-Kebab-Case (Chicago).
+• Контекстное меню и горячие клавиши: правый клик по выделенному тексту или настраиваемые сочетания клавиш.
+• Поддержка языков: русский, английский, португальский, испанский, французский, хинди и немецкий.
+
+
+--------------------------------------------------------------------------------
+BLOCO 2: PRIVACIDADE (PRIVACY PRACTICES TAB)
+--------------------------------------------------------------------------------
+
+1. Single Purpose Policy (English - Required):
+Change Case has a single purpose: to convert and format text casing (such as UPPERCASE, lowercase, Title Case, camelCase, snake_case, and others) from the user's clipboard or selected text on the active web page, operating 100% locally in the browser.
+
+2. Technical Permission Justifications (ALWAYS in English):
+
+- clipboardRead:
+  Required to read the text currently stored in the user's clipboard when the user opens the extension popup or triggers a keyboard shortcut to convert clipboard text.
+
+- clipboardWrite:
+  Required to write the converted text back to the user's clipboard after the user selects a case conversion format.
+
+- contextMenus:
+  Required to add the "Change Case" submenu to the browser's right-click context menu when the user selects text on a web page.
+
+- activeTab:
+  Required to access the currently active tab only when the user explicitly clicks a context menu item or triggers a keyboard shortcut, in order to read the selected text or replace it in editable fields.
+
+- scripting:
+  Required to inject a minimal content script into the active tab upon user action to read the highlighted text, replace it in editable inputs/textareas, or display a brief visual toast notification confirming the conversion.
+
+3. Remote Code Declaration:
+Select: "No, I am not using remote code"
+(All JavaScript, CSS, and HTML files are packaged locally inside the extension.)
+
